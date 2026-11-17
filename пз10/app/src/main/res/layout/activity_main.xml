@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/textField"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:gravity="top"
+        android:hint="Введите текст"
+        android:inputType="textMultiLine"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/saveInternalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Сохранить"
+        android:onClick="saveInternal"
+        app:layout_constraintTop_toBottomOf="@id/textField"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/loadInternalButton" />
+
+    <Button
+        android:id="@+id/loadInternalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Загрузить"
+        android:onClick="loadInternal"
+        app:layout_constraintTop_toBottomOf="@id/textField"
+        app:layout_constraintStart_toEndOf="@id/saveInternalButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/saveExternalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Сохранить во внешнее"
+        android:onClick="saveExternal"
+        app:layout_constraintTop_toBottomOf="@id/saveInternalButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/loadExternalButton" />
+
+    <Button
+        android:id="@+id/loadExternalButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Загрузить оттуда"
+        android:onClick="loadExternal"
+        app:layout_constraintTop_toBottomOf="@id/loadInternalButton"
+        app:layout_constraintStart_toEndOf="@id/saveExternalButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/listButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Список файлов"
+        android:onClick="showFileList"
+        app:layout_constraintTop_toBottomOf="@id/saveExternalButton"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/listButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

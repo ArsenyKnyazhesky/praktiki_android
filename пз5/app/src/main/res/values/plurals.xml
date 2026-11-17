@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="flowers">
+        <item quantity="one">%d цветок</item>
+        <item quantity="two">%d цветка</item>
+        <item quantity="few">%d цветка</item>
+        <item quantity="many">%d цветков</item>
+        <item quantity="other">%d цветка</item>
+    </plurals>
+</resources>
